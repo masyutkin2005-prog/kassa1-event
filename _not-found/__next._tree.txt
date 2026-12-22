@@ -1,4 +1,4 @@
 :HL["/kassa1-event/_next/static/css/db73a047876b0237.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"W1mqw4otZF7LDxhqVlZ7P","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ao7a2OL09dc8l_uZtD2jN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
