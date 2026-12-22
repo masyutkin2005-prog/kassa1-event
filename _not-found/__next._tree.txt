@@ -1,4 +1,4 @@
-:HL["/kassa1-event/_next/static/css/ecb98a58270b200f.css","style"]
+:HL["/kassa1-event/_next/static/css/feb480b468e59e1b.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"IfdCmXBmAorTymoOlk81d","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"aZlJ-xxJrFoaN7JBshATK","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
