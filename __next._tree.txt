@@ -1,0 +1,4 @@
+:HL["/kassa1-event/_next/static/css/db73a047876b0237.css","style"]
+:HL["/kassa1-event/_next/static/css/11e43272ed2d39d2.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"W1mqw4otZF7LDxhqVlZ7P","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
